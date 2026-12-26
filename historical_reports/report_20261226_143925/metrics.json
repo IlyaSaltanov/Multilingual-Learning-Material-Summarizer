@@ -1,0 +1,37 @@
+{
+  "commit_info": {
+    "commit_sha": "ca5224c3b8f9a7c10c2f17953b4fe7f1612db45e",
+    "run_id": "51962415314",
+    "event": "schedule",
+    "timestamp": "2026-12-26T14:39:24.083360"
+  },
+  "metrics": [
+    {
+      "language": "en",
+      "detected_language": "en",
+      "detected_confidence": 0.99,
+      "original_length": 100,
+      "summary_length": 30,
+      "reduction_percent": 70.0,
+      "test_status": "pass"
+    },
+    {
+      "language": "ru",
+      "detected_language": "ru",
+      "detected_confidence": 0.95,
+      "original_length": 150,
+      "summary_length": 45,
+      "reduction_percent": 70.0,
+      "test_status": "pass"
+    },
+    {
+      "language": "de",
+      "detected_language": "de",
+      "detected_confidence": 0.9,
+      "original_length": 200,
+      "summary_length": 60,
+      "reduction_percent": 70.0,
+      "test_status": "pass"
+    }
+  ]
+}
